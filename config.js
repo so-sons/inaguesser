@@ -19,6 +19,9 @@ window.GAME_CONFIG = {
   creditLink: { label: "イナズマイレブン公式選手図鑑 Inagle", url: "https://zukan.inazuma.jp/" },
   creditTail: "を元にしています。©LEVEL-5 Inc.",
 
+  // --- 投げ銭リンク（フッター）。不要なら null ---
+  support: { label: "☕ OFUSEで開発者を応援する", url: "https://ofuse.me/ea96441a", note: "サイトの維持・機能追加の励みになります" },
+
   // --- 質問モードの質問例（入力欄のプレースホルダー） ---
   qaExample: "男性ですか？",
 
