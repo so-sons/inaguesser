@@ -242,8 +242,7 @@ select.text { appearance: auto; }
 .tile.wide .tv { font-size: 13px; font-weight: 700; word-break: normal; }
 .tile .arrow { font-size: 11px; margin-left: 3px; }
 .tile .t + .t::before { content: " / "; opacity: .55; font-weight: 500; }
-/* 一部一致のチームは黄色タイルで示すだけ（下線・太字は付けない） */
-.tile .t.same { }
+.tile .t.same { font-weight: 900; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .gcard.new .tile { animation: tileIn .35s ease backwards; }
 .gcard.new .tile:nth-child(2) { animation-delay: .05s; }
 .gcard.new .tile:nth-child(3) { animation-delay: .10s; }
@@ -446,3 +445,15 @@ select.text { appearance: auto; }
 .genre-chip { font-size: 12px; font-weight: 900; color: var(--navy); background: #e8efff; border-radius: 999px; padding: 1px 10px; align-self: flex-start; }
 .rl-meta { font-size: 12px; color: var(--muted); font-weight: 700; }
 .rl-status { margin: 10px 0; }
+
+/* ---- チュートリアル ---- */
+.tut-modal { max-width: 440px; text-align: center; }
+.tut-title { font-size: 20px; font-weight: 900; color: var(--navy); margin: 2px 0 12px; line-height: 1.35; }
+.tut-p { font-size: 14px; line-height: 1.75; color: var(--ink); margin: 8px 0; text-align: left; }
+.tut-tiles { margin: 14px 0 16px; }
+.tut-dots { display: flex; justify-content: center; gap: 6px; margin: 16px 0 14px; }
+.tut-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--line-2); }
+.tut-dot.on { background: var(--navy-2); transform: scale(1.25); }
+.tut-row { display: flex; align-items: center; gap: 8px; }
+.tut-row .btn.primary { margin-left: auto; min-width: 104px; }
+.tut-skip { margin-right: auto; }
